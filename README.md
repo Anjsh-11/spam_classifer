@@ -1,16 +1,16 @@
-# 📧 Spam Detection API (Python + FastAPI)
+# Spam Detection API (Python + FastAPI)
 
 A beginner-friendly machine learning API that detects whether a given text message is **SPAM** or **NOT SPAM**, using:
 
-* Python 🐍
-* Scikit-learn 🤖
-* FastAPI 🚀
+* Python 
+* Scikit-learn
+* FastAPI 
 * TF-IDF Vectorization
 * Naive Bayes Classifier
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 spam_api/
@@ -40,14 +40,14 @@ spam_api/
 
 ---
 
-## 📦 Setup Instructions
+##  Setup Instructions
 
-### ✅ Prerequisites
+###  Prerequisites
 
 * Python 3.8 or newer
 * pip (Python package installer)
 
-### 🔧 Step-by-step
+###  Step-by-step
 
 ```bash
 # 1. Clone the repository (or download manually)
@@ -93,7 +93,7 @@ uvicorn api.main:app --reload
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 * **TF-IDF** is used to convert text messages into numerical vectors.
 * A **Multinomial Naive Bayes** classifier is trained on the vectorized data.
@@ -101,7 +101,7 @@ uvicorn api.main:app --reload
 
 ---
 
-## 📁 Dataset Info
+## Dataset Info
 
 This project uses the [SMS Spam Collection Dataset](https://archive.ics.uci.edu/ml/datasets/sms+spam+collection).
 
@@ -112,14 +112,14 @@ Make sure to rename the downloaded file to `spam_data.tsv` and place it in the r
 
 ---
 
-## ✍️ Author
+## Author
 
 * Name: obirikan
 * GitHub: [obirikan](https://github.com/obirikan)
 
 ---
 
-## ✅ To-Do
+## To-Do
 
 * [ ] Add frontend (optional)
 * [ ] Add logging and error handling
@@ -127,6 +127,6 @@ Make sure to rename the downloaded file to `spam_data.tsv` and place it in the r
 
 ---
 
-## 📜 License
+## License
 
 MIT License
