@@ -75,7 +75,7 @@ uvicorn api.main:app --reload
 
 ## 🔍 API Usage
 
-### 📬 Endpoint: `POST /predict`
+### Endpoint: `POST /predict`
 
 **Request Body (JSON):**
 
