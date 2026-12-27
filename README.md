@@ -110,12 +110,6 @@ This project uses the [SMS Spam Collection Dataset](https://archive.ics.uci.edu/
 
 Make sure to rename the downloaded file to `spam_data.tsv` and place it in the root directory.
 
----
-
-## Author
-
-* Name: obirikan
-* GitHub: [obirikan](https://github.com/obirikan)
 
 ---
 
@@ -125,8 +119,4 @@ Make sure to rename the downloaded file to `spam_data.tsv` and place it in the r
 * [ ] Add logging and error handling
 * [ ] Add retraining dataset with new data 
 
----
 
-## License
-
-MIT License
